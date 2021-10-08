@@ -20,7 +20,7 @@ Supports any double between 0.0 and 100.0
 Required entry: **'chance' | Double** 
 
 **TypeRequirement** | Entity's type should equal to this. | type: TYPE
-[URL='https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html']Click here for list of all entity types.[/URL]
+[Click here for list of all entity types.](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html)
 Required entry: **'entityType' | EntityType**
 
 **NameRequirement** | Entity's name should equal to this. | type: NAME
