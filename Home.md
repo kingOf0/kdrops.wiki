@@ -1,16 +1,16 @@
-First of all, you have to know theese two words: **Actions**and**[B]Requirements**.
+First of all, you have to know theese two words: [B]Actions and Requirements[/B].
 
 Actions[/B]
 These are things that executed when all requirements is met.
  
-**Command Action |**Executes a command. | type:**COMMAND**
-Required entry: '**command' | String**
+[B]Command Action |[/B]Executes a command. | type:**COMMAND**
+Required entry: [B]command' | String[/B]
 
-**DropAction |**Drops an item at entity's location. | type:**DROP**
-Required entry: **'item' | XItemStack
+[B]DropAction |[/B]Drops an item at entity's location. | type:**DROP**
+Required entry: [B]'item' | XItemStack[/B]
 
-[B]GiveAction |**Gives item to killer. | [/B]type:**GIVE**
-Required entry: **'item' | XItemStack
+[B]GiveAction |[/B]Gives item to killer. | [/B]type:**GIVE**
+Required entry: [B]'item' | XItemStack[/B]
 
 Requirements**
 These are required scenarios to run actions.
