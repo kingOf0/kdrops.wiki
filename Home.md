@@ -25,7 +25,7 @@ Required entry: **'entityType' | EntityType**
 
 **NameRequirement** | Entity's name should equal to this. | type: NAME
 Supports any double between 0.0 and 100.0
-Required entry: **'name' | String **
+Required entry: **'name' | String**
 
 
 **Examples**
