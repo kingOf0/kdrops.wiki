@@ -1,6 +1,6 @@
 First of all, you have to know theese two words: **Actions and Requirements**.
 
-**Actions**
+### **Actions**
 These are things that executed when all requirements is met.
  
 **Command Action** |Executes a command. | type:**COMMAND**
@@ -12,12 +12,12 @@ Required entry: **'item' | XItemStack**
 **GiveAction** | Gives item to killer. | type:**GIVE**
 Required entry: **'item' | XItemStack**
 
-Requirements**
+### **Requirements**
 These are required scenarios to run actions.
 
 **ChanceRequirement |**Chance. | type: CHANCE
 Supports any double between 0.0 and 100.0
-Required entry: **'chance' | Double 
+Required entry: **'chance' | Double** 
 
 TypeRequirement**| Entity's type should equal to this. | type: TYPE
 [URL='https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html']Click here for list of all entity types.[/URL]
@@ -25,10 +25,10 @@ Required entry: **'entityType' | EntityType**
 
 **NameRequirement** | Entity's name should equal to this. | type: NAME
 Supports any double between 0.0 and 100.0
-Required entry: **'name' | String 
+Required entry: **'name' | String **
 
 
-Examples**
+**Examples**
 
 ```java
 requirements:
