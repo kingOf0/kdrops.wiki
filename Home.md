@@ -15,7 +15,7 @@ Required entry: **'item' | XItemStack**
 ### **Requirements**
 These are required scenarios to run actions.
 
-**ChanceRequirement |**Chance. | type: CHANCE
+**ChanceRequirement** | Chance. | type: CHANCE
 Supports any double between 0.0 and 100.0
 Required entry: **'chance' | Double** 
 
