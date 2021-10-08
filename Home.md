@@ -29,13 +29,13 @@ Required entry: 'name' | String
 
 
 Examples
-`  requirements:
-    typeCheck:
-      type: TYPE
-      entityType: ZOMBIE
-    nameCheck:
-      type: NAME
-      name: "hombie"`
+   requirements:
+     typeCheck:
+       type: TYPE
+       entityType: ZOMBIE
+     nameCheck:
+       type: NAME
+       name: "hombie"
 . It will check is entity's type equal to ZOMBIE.
 . Then it will check is entity's name to "hombie".
 
