@@ -28,7 +28,7 @@ Supports any double between 0.0 and 100.0
 Required entry: **'name' | String**
 
 
-**Examples**
+### **Examples**
 
 ```java
 requirements:
