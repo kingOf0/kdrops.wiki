@@ -3,27 +3,27 @@ First of all, you have to know theese two words: **Actions and Requirements**.
 ### **Actions**
 These are things that executed when all requirements is met.
  
-**Command Action** |Executes a command. | type:**COMMAND**
+**Command Action** |Executes a command. | type: **COMMAND**
 Required entry: **command' | String**
 
-**DropAction** | Drops an item at entity's location. | type:**DROP**
+**DropAction** | Drops an item at entity's location. | type: **DROP**
 Required entry: **'item' | XItemStack**
 
-**GiveAction** | Gives item to killer. | type:**GIVE**
+**GiveAction** | Gives item to killer. | type: **GIVE**
 Required entry: **'item' | XItemStack**
 
 ### **Requirements**
 These are required scenarios to run actions.
 
-**ChanceRequirement** | Chance. | type: CHANCE
+**ChanceRequirement** | Chance. | type: **CHANCE**
 Supports any double between 0.0 and 100.0
 Required entry: **'chance' | Double** 
 
-**TypeRequirement** | Entity's type should equal to this. | type: TYPE
+**TypeRequirement** | Entity's type should equal to this. | type: **TYPE**
 [Click here for list of all entity types.](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html)
 Required entry: **'entityType' | EntityType**
 
-**NameRequirement** | Entity's name should equal to this. | type: NAME
+**NameRequirement** | Entity's name should equal to this. | type: **NAME**
 Supports any double between 0.0 and 100.0
 Required entry: **'name' | String**
 
